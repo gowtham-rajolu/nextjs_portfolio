@@ -5,7 +5,14 @@
     "linkedin":"https://www.linkedin.com/in/gowtham-rajolu-242218218/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BwSgNoTg%2BSuaNHIECSx8GLA%3D%3D",
     "youtube":"https://www.youtube.com/@LoopProgramming",
     "instagram":"https://www.instagram.com/_._gowtham_nani_._/?igsh=bDZ3OW02Nml1M2xn#",
-    "roles":["Frontend Developer","Backend Developer","Full Stack Developer","Designer", "Ethical Hacker","AI Engineer","and more..."],
+    "roles": [
+  "Cloud Engineer",
+  "DevOps Engineer",
+  "Full Stack Developer",
+  "AI/ML Engineer",
+  "Backend Developer",
+  "Cybersecurity Enthusiast"
+],
     "projects": [
 {
   "title": "URL Shortener Web App",
@@ -34,11 +41,16 @@
       "description":"A responsive web application that allows users to convert amounts between different currencies using real-time exchange rates. It fetches live data from a public currency exchange API and performs instant conversion based on user-selected currencies and input amount. The app is built using modern frontend technologies and hosted on Netlify at currencyconverterfor4.netlify.app. It showcases skills in API integration, user interface design, and client-side JavaScript development.",
       "link":"https://currencyconverterfor4.netlify.app/"
     },
+        {
+  "title": "Pancreatic Surgery Risk Prediction System",
+  "description": "An AI-powered healthcare decision support system that predicts pancreatic surgery outcomes across pre-operative, intra-operative, and post-operative stages. Built using FastAPI, Express.js, MongoDB, and Machine Learning models. Provides risk assessment, complication prediction, recovery forecasting, and explainable recommendations for surgical planning.",
+  "link": "YOUR_GITHUB_LINK"
+},
     {
-      "title":"Chat App Dashboard (Next.js + Socket.IO)",
-      "description":"A real-time chat dashboard built with Socket.IO, offering seamless, low-latency communication. Users can join rooms, send and receive messages instantly via WebSockets, and enjoy dynamic updates without reloading the page. The UI is fully responsive, modern, and optimized for smooth user experience. Key features include real-time message rendering, automatic scroll-to-latest, message status updates, and room-based conversation handling. Ideal for collaboration tools, support chat systems, or community messaging apps.",
-      "link":"https://github.com/gowtham-rajolu/chat-app"
-    },
+  "title": "Scalable Real-Time Chat Platform",
+  "description": "A production-oriented real-time chat application built with Express.js, Socket.IO, Redis Pub/Sub, MongoDB, and JWT authentication. Features include email verification, HTTP-only cookie authentication, room-based messaging, horizontal scaling using Redis, rate limiting, and secure session management. Designed with scalability and security best practices suitable for modern cloud deployments.",
+  "link": "https://github.com/gowtham-rajolu/chat-room"
+},
     {
       "title":"Vision-Controlled Automation System",
       "description": "A smart automation system that integrates Computer Vision (via OpenCV) with Arduino to detect visual cues and trigger real-world hardware actions. The system uses a webcam to analyze images or video in real-time, such as recognizing hand gestures, faces, or color objects, and sends signals to an Arduino microcontroller to activate components like motors, LEDs, or buzzers. This project bridges AI-driven perception with embedded hardware control, making it ideal for smart home automation, gesture-controlled robots, or AI-based security systems.",
@@ -61,5 +73,15 @@
     }
 
   ],
- "about": "Hi, I’m Gowtham Rajolu, a Computer Science student with a passion for building intelligent, user-centric digital solutions. I work with modern web and AI technologies like Next.js, Streamlit, and FastAPI, focusing on automation, responsive design, and seamless user experience. I enjoy combining software development with emerging tools in AI to create smart and scalable applications.\n\nBeyond tech, I’m also a professional photographer, videographer, and editor, skilled in capturing and crafting compelling visual stories. My dual interest in technology and creativity helps me bring a balanced and unique approach to everything I build—whether it's code or content.\n\nI'm continuously learning, exploring new tools, and pushing myself to grow in both the tech and creative fields."
+    "skills": {
+  "languages": ["Java", "Python", "JavaScript", "SQL"],
+  "frontend": ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
+  "backend": ["Node.js", "Express.js", "FastAPI"],
+  "database": ["MongoDB", "MySQL", "Redis"],
+  "cloud": ["AWS EC2", "AWS S3", "GitHub Actions"],
+  "tools": ["Git", "Docker", "Postman", "Linux"],
+  "ai_ml": ["Machine Learning", "Streamlit", "OpenCV", "Prompt Engineering"]
+}
+    ,
+ "about": "Computer Science graduate passionate about Cloud Computing, DevOps, Artificial Intelligence, and Full Stack Development. Experienced in building scalable web applications using Next.js, Express.js, FastAPI, MongoDB, Redis, and modern cloud technologies. Strong interest in system design, automation, cybersecurity, and distributed systems. Continuously exploring emerging technologies and applying them through real-world projects ranging from AI-powered platforms to cloud-native applications."
 }
